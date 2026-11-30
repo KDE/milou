@@ -33,6 +33,10 @@ add_definitions(-DQT_DISABLE_DEPRECATED_BEFORE=0x050f00)
 
 add_definitions(-DQT_NO_FOREACH -DQT_NO_KEYWORDS)
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 add_subdirectory(lib)
 add_subdirectory(plasmoid)
 
