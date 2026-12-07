@@ -44,6 +44,7 @@
                 "Name[ta]": "விஷேஷ் ஹண்டா",
                 "Name[tr]": "Vişeş Handa",
                 "Name[uk]": "Vishesh Handa",
+                "Name[uz]": "Vishesh Handa",
                 "Name[zh_CN]": "Vishesh Handa",
                 "Name[zh_TW]": "Vishesh Handa"
             }
@@ -93,6 +94,7 @@
         "Description[tr]": "Ara ve başlat",
         "Description[ug]": "ئىزدە ۋە ئىجرا قىل",
         "Description[uk]": "Пошук і запуск",
+        "Description[uz]": "Qidiriş va işga tuşiriş",
         "Description[zh_CN]": "搜索并启动",
         "Description[zh_TW]": "搜尋與啟動",
         "EnabledByDefault": true,
@@ -149,6 +151,7 @@
         "Name[tr]": "Ara",
         "Name[ug]": "ئىزدە",
         "Name[uk]": "Пошук",
+        "Name[uz]": "Qidiriş",
         "Name[zh_CN]": "搜索",
         "Name[zh_TW]": "搜尋",
         "Website": "https://kde.org"
